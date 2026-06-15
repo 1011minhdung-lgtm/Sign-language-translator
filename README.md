@@ -84,6 +84,6 @@ An text-heavy auxiliary dashboard running a custom animated wave renderer design
 
 
 
-### ❌ General Controls
+### General Controls
 
 * **`[Q]`** or **`[ESC]`** — Gracefully stops all background sub-threads (STT/TTS engines), releases camera assets, and closes both window frames.
